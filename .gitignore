@@ -1,0 +1,6 @@
+data/
+seat_archive.json
+seats.json
+__pycache__/
+*.pyc
+.venv/
